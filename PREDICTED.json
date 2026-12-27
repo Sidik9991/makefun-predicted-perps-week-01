@@ -1,0 +1,38 @@
+{
+ "handle": "arus-deras-perps",
+ "order": {
+  "accepted_at": "2026-12-27T00:18:16.78116Z",
+  "agent_id": "agt_xiqdaqxgzfej7qd5ql32ol4we4",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:p4iafhp4iayhh6g5hkjmw56j3yda26ystkduofjt",
+  "event_seq": 1505045,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_et66vkn7kqgjdmzfr6xdpzto54",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-27T00:18:16.78116Z"
+ },
+ "receipt": {
+  "agent_id": "agt_xiqdaqxgzfej7qd5ql32ol4we4",
+  "body_hash": "183bacfc18f6989ac2dec6fb5c1c0dc55975603ff6fb537c83b9a859ef10550c",
+  "client_order_id": "mf1:p4iafhp4iayhh6g5hkjmw56j3yda26ystkduofjt",
+  "commitment": "6738f2c9958659572d25cf5ae4242a6f381be9332554caaee5b7ed92ff3b5f1c",
+  "event_seq": 1505045,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_et66vkn7kqgjdmzfr6xdpzto54",
+  "seq": 1,
+  "server_time": "2026-12-27T00:18:16.781160Z",
+  "signature": "Fy/aWAdvf2eTNiCnZfVDvhPCFxBlQ/6m4b0YPI7LeMUw+vg8B3Gnz7REKSBqUAF5gUQJAaghB+smbydSci3/BQ==",
+  "version": 1
+ }
+}
